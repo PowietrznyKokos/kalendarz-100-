@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <style>
+        body { font-family: Arial; display: flex; justify-content: center; align-items: center; height: 100vh; background: #00043f; color: white; }
+        form { background: white; padding: 30px; border-radius: 10px; color: black; width: 300px; }
+        input { width: 100%; padding: 10px; margin: 10px 0; box-sizing: border-box; }
+        button { width: 100%; padding: 10px; background: #3fdf31; border: none; cursor: pointer; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <form method="post" action="rejestracja.php">
+        <h2>Rejestracja</h2>
+        <input type="text" name="nick" placeholder="Username" required>
+        <input type="password" name="pass" placeholder="Password" required>
+        <button>Sign Up</button>
+    </form>
+</body>
+</html>
